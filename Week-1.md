@@ -1,6 +1,6 @@
 # Week 1:
 
 ## Done:
-Camera settings and game logic should be implemeted this week.
+Camera settings and game logic should be implemented this week.
 
 ## To do next week:
